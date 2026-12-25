@@ -26,7 +26,6 @@ function hasPathTraversal(input) {
     let decodedInput = input;
     try {
         decodedInput = decodeURIComponent(input);
-        decodedInput = decodeURIComponent(decodedInput);
     } catch (err) {}
 
     const pathTraversalPattern = /(\.\.(\/|\\))+/;
